@@ -1,16 +1,23 @@
-# project
+# Public Transit App
 
-A new Flutter project.
+A Flutter prototype for a public transport card. Hold the card to your phone to read it over NFC, see its profile and history, and load a new pass.
 
-## Getting Started
+This is a prototype: the server is simulated in `lib/services/mock_api_service.dart`, and nothing is paid or written to the card.
 
-This project is a starting point for a Flutter application.
+## Run
 
-A few resources to get you started if this is your first Flutter project:
+You need Flutter with Dart 3.8 or newer, and a phone with NFC.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Structure
+
+| Path | Role |
+|---|---|
+| `lib/screens` | Home, NFC scan, profile and passes |
+| `lib/models` | The passes you can buy |
+| `lib/services` | Simulated server |
+| `lib/theme` | Colours and text styles |
